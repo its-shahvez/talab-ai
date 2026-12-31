@@ -1,0 +1,51 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run src",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "description": "Talab AI restaurant workspace",
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.2",
+    "@fontsource/ibm-plex-sans-arabic": "^6.0.1",
+    "@hookform/resolvers": "^7.1.2",
+    "@tanstack/react-query": "^5.109.0",
+    "bootstrap": "^5.3.9",
+    "html2canvas": "^1.4.1",
+    "i18next": "^27.2.17",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.98.0",
+    "papaparse": "^5.7.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-i18next": "^18.0.5",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3",
+    "zod": "^4.6.7"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^22.20.8",
+    "@types/papaparse": "^5.5.3",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
+  }
+}
